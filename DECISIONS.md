@@ -1,7 +1,5 @@
 # Fiche de décisions — Projet 2 INF1007
 
-> Brouillon tenu au fil du projet. À reformuler avec vos mots avant la remise.
-
 | Choix | Options envisagées | Choix retenu et justification | Validé par l'auxiliaire (date) |
 |---|---|---|---|
 | Domaine | Notes de jeux vidéo Steam (« bon jeu ou non ») ; chances de battre un boss selon le loot ; vélos en libre-service ; réussite scolaire ; habitudes de vie et poids | **Basketball / NBA 2K.** Les jeux vidéo Steam ont été écartés parce qu'une autre équipe avait déjà ce sujet. L'idée du loot a été abandonnée : aucun jeu de données réel n'existe, et générer des données nous-mêmes aurait été refusé (le modèle n'aurait fait que retrouver notre formule). NBA 2K nous motive et se distingue de l'équipe FC 25 par son angle : on prédit la note 2K à partir des **vraies stats NBA**, pas à partir des attributs du jeu. | Oui (2026-11-13) |

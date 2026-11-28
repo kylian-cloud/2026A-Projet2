@@ -52,8 +52,6 @@ def charger_csv(chemin: str = FICHIER_CSV) -> pd.DataFrame:
         FileNotFoundError: si le fichier n'existe pas (vérifier avec os.path.exists).
         DonneeInvalideError: si une colonne attendue manque.
     """
-    # TODO (A)
-
     if not os.path.exists(chemin):
         raise FileNotFoundError(f"Fichier introuvable : {chemin}")
     df = pd.read_csv(chemin, index_col=0)
@@ -217,7 +215,6 @@ class VariableCategorielle(Variable):
     """Variable catégorielle avec une liste de valeurs possibles."""
 
     def __init__(self, nom: str, etiquette: str, valeurs: list[str]) -> None:
-        # TODO (A)
         super().__init__(nom,etiquette)
         self._valeurs = valeurs
 
